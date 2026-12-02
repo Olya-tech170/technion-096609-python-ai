@@ -1,6 +1,7 @@
 # Student lesson — From CSV to group averages with pandas
 
 **Presenters:** Naama Cohen, Olya Brailovskaya
+[Download the lesson files (.zip)](https://download-directory.github.io/?url=https%3A%2F%2Fgithub.com%2FEdenHeilprin%2Ftechnion-096609-python-ai%2Ftree%2Fmain%2Fstudent-lessons%2FOlya-tech170&filename=pandas-lesson)
 
 A CSV file stores data in rows and columns, like a spreadsheet. Today you’ll use **pandas**, a Python library for working with tables, to open a CSV, keep the rows you need, and compare averages for two groups.
 
